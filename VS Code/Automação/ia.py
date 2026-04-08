@@ -1,0 +1,23 @@
+import pyautogui as py
+import time as t
+
+t.sleep(1.0)
+py.press('winleft')
+t.sleep(0.7)
+py.write('chrome')
+t.sleep(0.7)
+py.press('enter')
+t.sleep(2.5)
+py.write('https://chatgpt.com', interval=0.05)
+t.sleep(0.5)
+py.press('enter')
+t.sleep(5.0)
+py.click(700, 900) 
+t.sleep(1.0)
+py.write('Qual a previsao do tempo para hoje em Sao Paulo?', interval=0.05)
+t.sleep(0.5)
+py.press('enter')
+t.sleep(7.0)
+py.hotkey('alt', 'f4')
+t.sleep(0.5)
+py.alert('Fim do Script!')
